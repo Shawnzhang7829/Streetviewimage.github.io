@@ -1,0 +1,4 @@
+1. cmd
+2. conda activate mxnet
+3. python  1+ Tab
+4. run ~~
